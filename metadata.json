@@ -1,0 +1,6 @@
+{
+  "name": "SafeRoute",
+  "description": "Public cross-device live location tracking and safer route navigation on Google Maps with a warm, calming interface.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
